@@ -19,18 +19,5 @@ var isHappy = function(n) {
 
         n=sum
     }
-
     return 
-
-
-
-    // let org = n
-    // let sum = 0
-    // while(org>0)
-    // {
-    //     let num = org%10
-    //     sum=sum+(num**2)
-    //     org = Math.floor(org/10)
-    // }
-    // console.log(sum)
 };
